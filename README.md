@@ -20,9 +20,13 @@ Site vitrine e cardápio digital da Padaria Rene, onde o cliente escolhe os prod
 
 padaria-rene/
 ├── index.html      # Estrutura da página
+
 ├── styles.css      # Estilos e layout responsivo
+
 ├── script.js       # Produtos, filtros, carrinho e WhatsApp
+
 ├── README.md       # Documentação
+
 └── img/            # Fotos dos produtos e da loja
 
 Para mudar o número do WhatsApp, edite a primeira linha do arquivo script.js:
