@@ -1,6 +1,6 @@
 🥖 Mercado • Padaria • Hortifruti 🍎
 
-Site vitrine e cardápio digital da Padaria Rene, onde o cliente escolhe os produtos, monta o carrinho e envia o pedido direto pelo WhatsApp para retirada sem fila.
+Site vitrine e cardápio digital da Padaria Rene, onde o cliente escolhe os produtos, monta o carrinho e envia o pedido direto pelo WhatsApp para retirada.
 
 ✨ O que o site tem
 
@@ -24,13 +24,6 @@ padaria-rene/
 ├── script.js       # Produtos, filtros, carrinho e WhatsApp
 ├── README.md       # Documentação
 └── img/            # Fotos dos produtos e da loja
-
-
-🚀 Como usar
-
-Baixe ou clone este repositório.
-
-Abra o arquivo index.html em qualquer navegador.
 
 Para mudar o número do WhatsApp, edite a primeira linha do arquivo script.js:
 
