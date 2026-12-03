@@ -19,6 +19,7 @@ Site vitrine e cardápio digital da Padaria Rene, onde o cliente escolhe os prod
 📂 Arquivos do Projeto
 
 padaria-rene/
+
 ├── index.html      # Estrutura da página
 
 ├── styles.css      # Estilos e layout responsivo
