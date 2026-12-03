@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padaria Rene</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Topo -->
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <div class="marca">
+        <span class="logo">R</span>
+        <div>
+          <strong>Padaria Rene</strong>
+          <small>Mercado - Padaria - Hortifruti</small>
+        </div>
+      </div>
+
+      <button type="button" class="btn-carrinho" onclick="abrirCarrinho()">
+        Pedido (<span id="qtd-carrinho">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <!-- Apresentação -->
+  <section class="hero">
+    <div class="container">
+      <span class="selo">Aberto hoje • 06h30 às 19h00</span>
+      <h1>Pão quentinho, bolos caseiros e café fresco na Padaria Rene.</h1>
+      <p>Escolha seus itens abaixo e envie seu pedido direto pelo WhatsApp para retirar sem fila.</p>
+      <div class="botoes-hero">
+        <a href="#cardapio" class="btn-vermelho">Ver Cardápio</a>
+        <a href="#contato" class="btn-borda">Endereço e Horários</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fornadas -->
+  <section class="fornadas">
+    <div class="container">
+      <h2>Horário das Fornadas</h2>
+      <div class="lista-fornadas">
+        <span>06:00</span>
+        <span>07:30</span>
+        <span>9:00</span>
+        <span>14:30</span>
+        <span>16:00</span>
+        <span>17:30</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <main id="cardapio" class="container secao">
+    <h2>Cardápio</h2>
+
+    <div class="filtros">
+      <button type="button" class="filtro ativo" onclick="filtrar('todos', this)">Todos</button>
+      <button type="button" class="filtro" onclick="filtrar('paes', this)">Pães</button>
+      <button type="button" class="filtro" onclick="filtrar('bolos', this)">Bolos</button>
+      <button type="button" class="filtro" onclick="filtrar('salgados', this)">Salgados</button>
+      <button type="button" class="filtro" onclick="filtrar('bebidas', this)">Bebidas</button>
+    </div>
+
+    <div id="grid-produtos" class="grid-produtos"></div>
+  </main>
+
+  <!-- Localização e Contato -->
+  <section id="contato" class="contato">
+    <div class="container contato-grid">
+      <div class="contato-mapa">
+        <h3>Onde Estamos</h3>
+        <p>Rua João Batista Dell Antônia, 167 - Jardim Zaira, Mauá -SP</p>
+        <div class="mapa-container">
+          <script>
+            !function(){let e=document.currentScript,r=document.createElement("script");
+            r.src="https://1map.com/js/script-for-user.js?embed_id=1332220",
+            r.async=!0,r.onload=()=>window.OneMap.initMap({anchor: e}),e.parentNode.insertBefore(r,e)}();
+          </script>
+        </div>
+      </div>
+      <div>
+        <h3>Funcionamento</h3>
+        <p>Ter a Sáb: 06h30 às 19h • Dom: 06h às 13h</p>
+      </div>
+      <div>
+        <h3>WhatsApp</h3>
+        <a id="link-whats-direto" href="#" target="_blank" rel="noopener noreferrer" class="btn-vermelho">
+          Falar com a Padaria
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <p>© 2026 Padaria Rene</p>
+  </footer>
+
+  <!-- Carrinho Lateral -->
+  <div id="carrinho-modal" class="modal hidden">
+    <div class="modal-fundo" onclick="abrirCarrinho()"></div>
+    <div class="modal-caixa">
+      <div class="modal-topo">
+        <h3>Seu Pedido</h3>
+        <button type="button" onclick="abrirCarrinho()" class="fechar">&times;</button>
+      </div>
+
+      <div id="lista-carrinho" class="lista-carrinho">
+        <p class="vazio">Nenhum item adicionado.</p>
+      </div>
+
+      <div class="modal-rodape">
+        <div class="total">
+          <span>Total:</span>
+          <strong id="total-carrinho">R$ 0,00</strong>
+        </div>
+        <input id="nome-cliente" type="text" placeholder="Seu nome (opcional)" />
+        <button type="button" class="btn-vermelho largura-total" onclick="enviarWhatsApp()">
+          Enviar no WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
