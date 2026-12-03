@@ -4,7 +4,7 @@ const produtos = [
   { nome: "Pão Francês (1 un.)", desc: "Quentinho e crocante.", preco: 1.60, cat: "paes", img: "img/pao_frances.jpg" },
   { nome: "Pão de Queijo (1 un.)", desc: "Assado na hora.", preco: 3.90, cat: "paes", img: "img/pao_de_queijo.jpg" },
   { nome: "Bolo de Fubá", desc: "Com pedaços de goiabada.", preco: 12.50, cat: "bolos", img: "img/bolo_de_fuba.jpg" },
-  { nome: "Panetone", desc: "Com pedaços de chocolate.", preco: 22.00, cat: "bolos", img: "img/chocotone.jpg" },
+  { nome: "Mini Panetone", desc: "Com pedaços de chocolate.", preco: 2.99, cat: "bolos", img: "img/chocotone.jpg" },
   { nome: "Sonho de Creme", desc: "Massa macia com açúcar.", preco: 7.50, cat: "bolos", img: "img/sonho.jpg" },
   { nome: "Coxinha de Frango", desc: "Frango temperado com catupiry.", preco: 8.00, cat: "salgados", img: "img/coxinha.jpg" },
   { nome: "Pão na Chapa", desc: "Com manteiga ou requeijão.", preco: 5.00, cat: "salgados", img: "img/pao_na_chapa.jpg" },
